@@ -1,16 +1,73 @@
-/*Primer y segundo punt*/
-
+/*Punto 1, punto 2 ,punto 5  y punto 6*/
 body {
   text-align: center;
-  padding: 40px;
-  background-color: #00a5f8; 
+  padding: 0;
+  background-color: #00a5f8;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #0077b6;
+  color: white;
+  padding: 10px 20px;
+  position: relative;
+}
+
+.logo {
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+#menu {
+  display: none;
+}
+
+.icono {
+  font-size: 1.8em;
+  cursor: pointer;
+  display: block;
+}
+
+.menu {
+  display: none;
+  background-color: #0096c7;
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  border-radius: 10px;
+  padding: 10px 20px;
+}
+
+.menu ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin: 10px 0;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+#menu:checked + .icono + .menu {
+  display: block;
 }
 
 .contenedor {
   display: flex;
   align-items: center;
   justify-content: center;
- 
+  flex-wrap: wrap;
+  margin-top: 40px;
 }
 
 .texto {
@@ -18,6 +75,7 @@ body {
   padding: 20px;
   border-radius: 10px;
   max-width: 350px;
+  margin: 10px;
 }
 
 .imagen img {
@@ -27,67 +85,257 @@ body {
 }
 
 
+@media (max-width: 767px) {
+  body {
+    font-size: 14px;
+  }
+  h1 {
+    font-size: 20px;
+  }
+  p {
+    font-size: 14px;
+  }
+}
 
-@media (min-width: 768px) and (max-width: 991px) {
+
+@media (min-width: 768px) and (max-width: 991px)  {
   body {
     background-color: #ff8800;
+    font-size: 16px;
+    
   }
 
-  .texto {
-  background-color: rgb(255, 255, 255);
-  color: rgb(0, 0, 0);
-  max-width: 150px;
-  margin-left: 30px;
-  order: 2;
+  .menu {
+    display: block;
+    position: static;
+    background: none;
   }
 
-  .imagen {
-    order: 1; 
-    max-width: auto;
+  .menu ul {
+    display: flex;
+  }
+
+  .menu li {
+    margin: 0;
+  }
+
+  .icono {
+    display: none;
+  }
+
+  .menu a {
+    background: none;
+    padding: 8px 12px;
+  }
+
+  .menu a:hover {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 5px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+  p {
+    font-size: 16px;
   }
 }
 
-
-@media (min-width: 992px) and (max-width: 1199px) {
-  body {
-    background-color: #ff0000;
-  }
-  .texto {
-    color: white;
-    background-color: #000000;
-    max-width: 200px;
-    margin-right: 100px;
-    border-radius: 50px;
-  }
- 
-  .imagen {
-    margin-top: 300px;
-    max-width: 500px;
-  }
-  }
-
-
-@media (min-width: 1200px) and (max-width: 1400px) {
+@media (min-width: 992px) {
   body {
     background-color: #ff04de;
+    font-size: 18px;
+  }
+
+  .menu {
+    display: block;
+    position: static;
+    background: none;
+  }
+
+  .menu ul {
+    display: flex;
+  }
+
+  .menu a {
+    background: none;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 15px;
+  }
+
+
+  .icono {
+    display: none;
+  }
 
   .texto {
-    max-width: 500px;
-    margin-left: 50px;
-    border-radius: 50px;
-    background-color: #cf8cc6;
-      order: 2;
+    order: 1;
   }
 
-  .imagen {
-    order: 1; 
-    max-width: auto;
+ h1 {
+    font-size: 30px;
   }
 
+  p {
+    font-size: 18px;
+  }
+} 
+
+
+/*Punto 8*/
+.contenedor-card h1 {
+  color: black;
+  text-align: center;
+}
+
+.contenedor-card {
+  text-align: center;
+  margin: 30px auto;
+}
+
+.tarjeta {
+  background-color: rgba(255, 255, 255, 0.705);
+  border-radius: 10px;
+  padding: 20px;
+  margin: 15px auto;
+  width: 80%;  
+}
+
+
+@media (min-width: 992px) {
+  .tarjeta {
+    width: 25%;
+    display: inline-block; 
+    vertical-align: top;
+    margin: 10px;
+  }
+}
+
+/*punto 9*/
+@media print {
+  body {
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    font-size: 13px;
+  }
+
+  header, .icono, .menu {
+    display: none ;
+  }
+
+  .texto, .tarjeta {
+    border: 2px solid #000000;
+    width: auto;
+  }
+
+  img {
+    max-width: 100px;
   }
 
 }
 
 
+/*punto 10*/
+.formulario {
+  background-color: rgb(6, 126, 173);
+  padding: 20px;
+  border-radius: 10px;
+  margin: 30px auto;
+  width: 90%;
+  max-width: 400px;
+}
+
+.formulario h2 {
+  color: #0077b6;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+   margin-bottom: 20px;
+}
+
+input[type="submit"] {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  margin-top: 10px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+input[type="submit"]:hover {
+  background-color: #005f8a;
+}
+
+/*punto 11*/
+@media (max-width: 47.9em) {
+  .formulario {
+    width: auto;
+    background-color: #00d9ff;
+    font-size: 0.9rem;
+  }
+}
+
+@media (min-width: 48em) and (max-width: 61.9em) {
+  .formulario {
+    background-color: #00d9ff;
+    max-width: 31.25em; 
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 62em) {
+  .formulario {
+    background-color: #00d9ff;
+    max-width: 37.5em; 
+    font-size: 1.1rem;
+  }
+}
 
 
+/*punto 12*/
+.imagen img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 10px;
+}
+
+
+@media (max-width: 767px) {
+  .imagen img {
+    content: url("switch2.png");
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  .imagen img {
+    content: url("xboxx.jpg");
+  }
+}
+
+
+@media (min-width: 992px) {
+  .imagen img {
+    content: url("playstation5.jpg");
+  }
+}

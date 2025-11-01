@@ -7,6 +7,21 @@
     <title>Página Adaptativa</title>
 </head>
 <body>
+     <header>
+        <div class="logo">Menu</div>
+        <input type="checkbox" id="menu">
+        <label for="menu" class="icono">☰</label> 
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Nosotros</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
     <div class="contenedor">
         <div class="texto">
             <h1>Diseño Responsivo</h1>
@@ -14,8 +29,45 @@
         </div>
         
         <div class="imagen">
-            <img src="responsivo.png ">
+            <img src="responsivo.png" alt="Diseño responsivo">
         </div>
     </div>
+
+
+
+    <div class="contenedor-card">
+        <h1>Tarjetas</h1>
+        <div class="tarjeta">
+            <h2>Tarjeta 1</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptate perferendis repudiandae repellendus id quaerat libero ab! Modi, totam sed, quod optio commodi quisquam, quia laudantium distinctio excepturi magnam architecto iste?</p>
+        </div>
+
+        <div class="tarjeta">
+            <h2>Tarjeta 2</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vero exercitationem ratione pariatur odit ad dolore! Officiis reiciendis voluptatum id unde sed ab consequatur, cupiditate ea molestias. Repellat sunt exercitationem expedita!</p>
+        </div>
+
+        <div class="tarjeta">
+            <h2>Tarjeta 3</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum consectetur magni nam dolorum mollitia hic, unde porro cumque, maxime earum debitis? Eaque voluptate distinctio laudantium similique, doloremque esse nihil eligendi?</p>
+        </div>
+    </div>
+
+    <section class="formulario">
+  <h2>Contáctanos</h2>
+  <form>
+    <label for="nombre">Nombre completo:</label>
+    <input type="text" id="nombre" name="nombre " placeholder="Escribe tu nombre completo">
+
+    <label for="email">Correo:</label>
+    <input type="email" id="email" name="email" placeholder="Escribe tu correo">
+
+    <label for="mensaje">Mensaje:</label>
+    <textarea id="mensaje" name="mensaje" placeholder="Escribe que te parecio el sitio"></textarea>
+
+    <input type="submit" value="Enviar">
+  </form>
+</section>
+
 </body>
 </html>
