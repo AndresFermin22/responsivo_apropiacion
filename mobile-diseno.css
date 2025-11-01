@@ -1,0 +1,31 @@
+/*Tercer punto*/
+body {
+    padding: 30px;
+    background-color: #1900ff;
+    text-align: center;
+}
+
+.contenedor {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+@media (min-width: 768px) {
+    body {
+        background-color: #8d4b00;
+    }
+    .contenedor {
+        max-width: 1199px;
+        margin: auto;
+    }
+}
+
+@media (min-width: 1200px) {
+    body {
+        background-color: #eb4353;
+    }
+    .contenedor {
+        max-width: 1700px;
+    }
+}

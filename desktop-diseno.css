@@ -1,0 +1,34 @@
+/*Cuarto punto*/
+body {
+    margin: 0;
+    padding: 60px;
+    background-color: #ffb3ba;
+    text-align: center;
+}
+
+.contenedor {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+}
+
+@media (min-width: 1280px) {
+    body {
+        background-color: #ff8800;
+    }
+    .contenedor {
+        max-width: 600px;
+    }
+}
+
+
+@media (max-width: 1279px) {
+    body {
+        background-color: #00ffe1;
+    }
+    .contenedor {
+        padding: 20px;
+    }
+}
